@@ -31,7 +31,7 @@ JavaScript-Counter/
 1. Clone this repository:
 
    ```bash
-   git clone https://github.com/YOUR-USERNAME/JavaScript-Counter.git
+   git clone https://github.com/K-Dilshan69/JavaScript-Counter.git
    ```
 
 2. Open the project folder.
@@ -58,9 +58,9 @@ This project was created to practice basic JavaScript concepts, including:
 
 ## Author
 
-**Kavindu**
+**Kawidu**
 
-GitHub: https://github.com/YOUR-USERNAME
+GitHub: https://github.com/K-Dilshan69
 
 ---
 
